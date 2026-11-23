@@ -14,7 +14,7 @@ export function Work() {
           </h2>
         </div>
         <p className="max-w-xs text-sm leading-relaxed text-muted">
-          Five roles, newest first. Personal builds are further down the page.
+          Five roles. AI and product work first. Personal builds are further down the page.
         </p>
       </div>
 

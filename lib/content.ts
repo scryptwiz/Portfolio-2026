@@ -6,7 +6,7 @@ export const profile = {
   email: "kelvide7@gmail.com",
   phone: "+234 814 131 6786",
   summary:
-    "I ship production mobile, backend, and AI systems, and I own them from the API through to the client. Five years of that, for teams in the US, Australia, India, and Nigeria.",
+    "I ship production AI, mobile, and the web and backend around them. I own a feature from the API through to the client. Five years of that, for teams in the US, Australia, India, and Nigeria.",
   aim: "I am interested in robotics and autonomous systems. That is where software, hardware, and intelligence meet.",
   links: {
     email: "mailto:kelvide7@gmail.com",
@@ -21,7 +21,7 @@ export const profile = {
 export const hiring = [
   {
     label: "Now",
-    value: "Mobile, backend, AI engineering, and fullstack",
+    value: "AI engineering, mobile, backend, and fullstack",
   },
   {
     label: "Based",
@@ -29,7 +29,7 @@ export const hiring = [
   },
   {
     label: "Focus",
-    value: "Robotics and applied AI",
+    value: "Applied AI",
     href: "#direction",
   },
 ];
@@ -51,16 +51,15 @@ export const work: WorkItem[] = [
     name: "Omenai",
     when: "Nov 2025 — Sep 2026",
     role: "Software engineer",
-    context: "Art marketplace. APIs, web, and mobile. Remote, United States.",
+    context: "Art marketplace. Owned the web, mobile, and backend. Remote, United States.",
     bullets: [
-      "Owned artwork editing across the API, web, and mobile, including role-based pricing for artists and galleries. About 30 artists and a partner gallery use it.",
+      "Owned features across the web, the mobile apps, and the backend. Artwork editing included role-based pricing for artists and galleries. About 30 artists and a partner gallery use it.",
+      "Integrated a support assistant on web and mobile. It answers questions that already have answers, and opens a ticket to report the issue only when they do not.",
       "Fixed a production bug in the third-party shipping rate API in 30 minutes and unblocked a stalled $5K order.",
-      "Rebuilt the media-heavy feed so it holds a stable 60 FPS, up from about 24–30, with faster loads.",
-      "Integrated an AI support assistant on web and mobile. It answers questions that already have answers, and opens a ticket only when they do not.",
-      "Set up QA across web and mobile, including pre-deployment API tests, plus API and app security checks.",
-      "Automated iOS and Android releases with GitHub Actions and EAS, and built an AR viewer plus a museum-style gallery with true aspect ratios.",
+      "Set up checks before a merge: pre-deployment API tests, plus API and app security checks.",
+      "Shipped the web gallery and the iOS and Android apps, including an AR viewer with true aspect ratios.",
     ],
-    stack: ["React Native", "Expo", "REST APIs", "GitHub Actions", "EAS"],
+    stack: ["Web", "Mobile", "REST APIs", "React Native"],
     links: [
       { label: "App Store", href: "https://apps.apple.com/app/6748387089" },
       { label: "Play Store", href: "https://play.google.com/store/apps/details?id=com.omenai.omenaiapp" },
@@ -69,6 +68,32 @@ export const work: WorkItem[] = [
   },
   {
     index: "02",
+    name: "Provolo",
+    when: "Aug 2025 — Aug 2026",
+    role: "Lead engineer",
+    context: "AI profiles, proposals, and resumes.",
+    bullets: [
+      "Designed the retrieval layer: embeddings of a curated proposal and profile corpus, so the model writes from real examples.",
+      "Owned the React frontend and most of the backend, including Polar payments, verified webhooks, device-bound sessions, and DNS-level email protections.",
+      "Led a 3-engineer team, with design, security, and marketing alongside. The product reached 6,500+ active users.",
+    ],
+    stack: ["React", "RAG", "Vector search", "Polar", "Go"],
+    links: [{ label: "Product", href: "https://www.provolo.org/" }],
+  },
+  {
+    index: "03",
+    name: "Lexicon",
+    when: "Feb 2025 — Jun 2025",
+    role: "Owned the product, WebbyWolf",
+    context: "An AI article generator. Remote, India.",
+    bullets: [
+      "Owned the build of thelexicon.ai on Next.js, Supabase, and the OpenAI API.",
+      "Shipped subscription-based access control on Supabase, so who could use the product was part of the build, and the interface motion with Framer Motion.",
+    ],
+    stack: ["Next.js", "Supabase", "OpenAI", "Framer Motion"],
+  },
+  {
+    index: "04",
     name: "Convose",
     when: "Mar 2025 — Jan 2026",
     role: "Lead mobile engineer",
@@ -81,32 +106,6 @@ export const work: WorkItem[] = [
     ],
     stack: ["React Native", "Expo", "Zustand", "MMKV", "FlashList", "Agora", "WebRTC"],
     links: [{ label: "App Store", href: "https://apps.apple.com/us/app/convose/id1211836516" }],
-  },
-  {
-    index: "03",
-    name: "Provolo",
-    when: "Aug 2025 — Aug 2026",
-    role: "Lead engineer",
-    context: "AI profiles, proposals, and resumes.",
-    bullets: [
-      "Led a 3-engineer team, with design, security, and marketing alongside. The product reached 6,500+ active users.",
-      "Designed the retrieval layer: embeddings of a curated proposal and profile corpus, so the model writes from real examples.",
-      "Owned the React frontend and most of the backend, including Polar payments, verified webhooks, device-bound sessions, and DNS-level email protections.",
-    ],
-    stack: ["React", "RAG", "Vector search", "Polar", "Go"],
-    links: [{ label: "Product", href: "https://www.provolo.org/" }],
-  },
-  {
-    index: "04",
-    name: "Lexicon",
-    when: "Feb 2025 — Jun 2025",
-    role: "Owned the product, WebbyWolf",
-    context: "An AI article generator. Remote, India.",
-    bullets: [
-      "Owned the build of thelexicon.ai on Next.js, Supabase, and the OpenAI API.",
-      "Shipped subscription-based access control, and the interface motion with Framer Motion.",
-    ],
-    stack: ["Next.js", "Supabase", "OpenAI", "Framer Motion"],
   },
   {
     index: "05",
@@ -128,7 +127,7 @@ export const experience = [
     when: "Nov 2025 — Sep 2026",
     title: "Software engineer",
     company: "Omenai",
-    summary: "Art marketplace across API, web, and mobile. Remote, United States. Shipping rates, feed performance, AR gallery, and an AI support assistant.",
+    summary: "Art marketplace. Owned the web, mobile, and backend. Remote, United States. Role-based pricing, and a support assistant that reports an issue only when it cannot answer.",
   },
   {
     when: "Aug 2025 — Aug 2026",
@@ -137,16 +136,16 @@ export const experience = [
     summary: "AI career platform. Retrieval over real proposals. 6,500+ active users.",
   },
   {
+    when: "Feb 2025 — Jun 2025",
+    title: "Owned the product",
+    company: "WebbyWolf",
+    summary: "Owned the build of thelexicon.ai, an AI article generator. Next.js, Supabase, and the OpenAI API.",
+  },
+  {
     when: "Mar 2025 — Jan 2026",
     title: "Lead mobile engineer",
     company: "Convose",
     summary: "Expo migration. App size 130MB+ to 63MB. Video, voice, and chat.",
-  },
-  {
-    when: "Feb 2025 — Jun 2025",
-    title: "Owned the product",
-    company: "WebbyWolf",
-    summary: "Owned the build of thelexicon.ai, an AI article generator.",
   },
   {
     when: "Jan 2023 — Feb 2025",
@@ -279,8 +278,8 @@ export const stack = [
     items: ["TypeScript", "Python", "Go", "Rust", "SQL"],
   },
   {
-    label: "Mobile",
-    items: ["React Native", "Expo", "Zustand", "FlashList", "MMKV"],
+    label: "AI",
+    items: ["OpenAI", "LangChain", "RAG", "Embeddings", "QLoRA"],
   },
   {
     label: "Web",
@@ -295,8 +294,8 @@ export const stack = [
     items: ["PostgreSQL", "Redis", "pgvector"],
   },
   {
-    label: "AI",
-    items: ["OpenAI", "LangChain", "RAG", "Embeddings", "QLoRA"],
+    label: "Mobile",
+    items: ["React Native", "Expo", "Zustand", "FlashList", "MMKV"],
   },
   {
     label: "Delivery",

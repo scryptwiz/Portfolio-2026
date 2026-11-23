@@ -15,11 +15,11 @@ export function Direction() {
         </h2>
         <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-16">
           <p className="text-lg leading-relaxed text-pine-muted">
-            Provolo retrieves real proposals before it writes. Lexicon generates articles through the OpenAI API. That is applied AI already in production. The certificate below is extra.
+            Provolo retrieves real proposals before it writes. Lexicon generates articles through the OpenAI API. Omenai answers a support question, and opens a ticket only when it cannot. That is applied AI already in production. The certificate below is extra.
           </p>
           <p className="text-lg leading-relaxed">
             Software, hardware, and intelligence meet there.
-            <sup className="text-lime">1</sup> The roles I am looking at now are mobile, backend, and AI engineering. Fullstack is welcome when the job is the whole product.
+            <sup className="text-lime">1</sup> The roles I am looking at now are AI engineering, mobile, and backend. Fullstack is welcome when the job is the whole product.
           </p>
         </div>
 
@@ -47,7 +47,7 @@ export function Direction() {
             If you are hiring, write to me.
           </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-pine-muted">
-            I am open to mobile, backend, and AI engineering roles, and to fullstack when the job is the whole product. Remote from Nigeria.
+            I am open to AI engineering, mobile, and backend roles, and to fullstack when the job is the whole product. Remote from Nigeria.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a

@@ -22,7 +22,7 @@ const plexMono = IBM_Plex_Mono({
 const siteUrl = getSiteUrl();
 const title = "Kelvin Ajayi — Software engineer";
 const description =
-  "Software engineer in Nigeria. A robotics enthusiast working in AI, mobile, and backend.";
+  "Software engineer in Nigeria. Ships production AI, mobile, web, and backend.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -35,9 +35,11 @@ export const metadata: Metadata = {
     "Kelvin Ajayi",
     "software engineer",
     "AI engineer",
-    "robotics",
-    "mobile engineer",
+    "Next.js",
+    "Supabase",
+    "PostgreSQL",
     "backend engineer",
+    "mobile engineer",
     "React Native",
     "Nigeria",
   ],
