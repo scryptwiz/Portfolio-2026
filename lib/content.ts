@@ -239,6 +239,14 @@ export const studies: Project[] = [
     ],
   },
   {
+    name: "Alpha search",
+    meta: "2026",
+    detail:
+      "Ask questions against the Alpha reading list. Keyword, BM25, semantic, or hybrid retrieval, then a grounded answer with citations. Python, OpenAI.",
+    href: "https://github.com/scryptwiz/alpha-search",
+    links: [{ label: "GitHub", href: "https://github.com/scryptwiz/alpha-search" }],
+  },
+  {
     name: "Trendbit",
     meta: "2026",
     detail:
